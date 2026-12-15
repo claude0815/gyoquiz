@@ -14,8 +14,8 @@
 # - Nach jeder inhaltlichen Änderung katalog.version erhöhen.
 
 katalog:
-  version: 4
-  stand: "2026-11-02"
+  version: 5
+  stand: "2026-12-15"
 verordnungen:
   - kurz: GyO-VO
     praefix: g
@@ -304,8 +304,8 @@ glossar:
     erklaerung: Eingebrachter Beitrag aus einem genehmigten Wettbewerb mit Dokumentation, Reflexion und Kolloquium; dann zählen alle Prüfungen vierfach (§§ 16, 18 AP-V).
   - begriff: Prüfungskonferenzen
     erklaerung: "Erste: Zulassung. Zweite: Ergebnisse der Prüfungen, zusätzliche mündliche Prüfungen. Dritte: Gesamtergebnis und Bestehen (§§ 7, 17, 18 AP-V)."
-  - begriff: Senatorin
-    erklaerung: Die Senatorin für Kinder und Bildung, oberste Schulbehörde im Land Bremen.
+  - begriff: Senator
+    erklaerung: Der Senator für Kinder und Bildung, oberste Schulbehörde im Land Bremen.
   - begriff: Zeugnis-VO, Sek-I-Gym-VO
     erklaerung: In diesem Quiz verwendete Kürzel für die Zeugnisverordnung vom 20. Juni 2013 und die Verordnung über die Sekundarstufe I des Gymnasiums vom 26. Juni 2009.
   - begriff: Lernentwicklungsbericht
@@ -384,9 +384,9 @@ fragen:
     richtig: Der Magistrat
     falsch:
       - Die Schulleitung der Oberstufe
-      - Ausschließlich die Senatorin für Kinder und Bildung
+      - Ausschließlich der Senator für Kinder und Bildung
       - Die Schulkonferenz
-    erklaerung: In Bremen die Senatorin für Kinder und Bildung, in Bremerhaven der Magistrat.
+    erklaerung: In Bremen der Senator für Kinder und Bildung, in Bremerhaven der Magistrat.
   - id: g008
     abschnitt: gyo-allgemein
     fundstelle: § 2a Abs. 1
@@ -454,7 +454,7 @@ fragen:
     richtig: Die Schulleiterin oder der Schulleiter auf Antrag
     falsch:
       - Die Klassenkonferenz auf Vorschlag der Tutorin
-      - Die Senatorin für Kinder und Bildung von Amts wegen
+      - Der Senator für Kinder und Bildung von Amts wegen
       - Niemand, die Höchstdauer von vier Jahren ist absolut
     erklaerung: Die Schulleitung kann auf Antrag in begründeten Ausnahmefällen verlängern.
   - id: g015
@@ -491,7 +491,7 @@ fragen:
     abschnitt: gyo-allgemein
     fundstelle: § 4 Abs. 4
     frage: Wer entscheidet über Ausnahmen beim Zugang, die in der Person der Schülerin oder des Schülers begründet sind?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Die aufnehmende Schulleitung
       - Die Klassenkonferenz der abgebenden Schule
@@ -523,14 +523,14 @@ fragen:
     frage: Wer legt das Wahlpflicht-, Profil-, Fach- und Kursangebot einer Schule fest?
     richtig: Die Schule selbst, nach ihren Möglichkeiten und abgestimmt mit benachbarten Oberstufen
     falsch:
-      - Die Senatorin für Kinder und Bildung einheitlich für alle Oberstufen des Landes
+      - Der Senator für Kinder und Bildung einheitlich für alle Oberstufen des Landes
       - Die Stadtgemeinde als Schulträger für alle Oberstufen der Stadt
       - Die Schülervertretung nach einer verbindlichen Abfrage der Kurswünsche
     erklaerung: Die Schule legt ihr Angebot nach personellen, räumlichen und sächlichen Möglichkeiten fest.
   - id: g022
     abschnitt: gyo-unterricht
     fundstelle: § 6 Abs. 1
-    frage: Was muss die Senatorin für Kinder und Bildung am Unterrichtsangebot einer Oberstufe genehmigen?
+    frage: Was muss der Senator für Kinder und Bildung am Unterrichtsangebot einer Oberstufe genehmigen?
     richtig: Das Profilangebot und die schulübergreifenden Kurse
     falsch:
       - Jeden einzelnen Grund- und Leistungskurs der Schule
@@ -967,7 +967,7 @@ fragen:
     richtig: Die Lehrkräfte der beteiligten Fächer
     falsch:
       - Die Schulleiterin oder der Schulleiter
-      - Die Senatorin für Kinder und Bildung
+      - Der Senator für Kinder und Bildung
       - Der Fachprüfungsausschuss des Profils
     erklaerung: Genehmigt wird von den Lehrkräften der beteiligten Fächer.
   - id: g067
@@ -988,7 +988,7 @@ fragen:
     falsch:
       - Nein, die Projektarbeit ist immer eine Einzelarbeit
       - Ja, alle Gruppenmitglieder erhalten dann dieselbe Note
-      - Ja, aber nur mit Genehmigung der Senatorin für Kinder und Bildung
+      - Ja, aber nur mit Genehmigung des Senators für Kinder und Bildung
     erklaerung: Einzel- oder Gruppenarbeit ist möglich; die individuelle Leistung muss erkennbar sein.
   - id: g069
     abschnitt: gyo-unterricht
@@ -1018,7 +1018,7 @@ fragen:
     falsch:
       - Sie sind in der Qualifikationsphase ausgeschlossen
       - Sie sind ohne Zustimmung bis zum Halbjahresende möglich
-      - Sie bedürfen der Zustimmung der Senatorin
+      - Sie bedürfen der Zustimmung des Senators
     erklaerung: Belegungsänderungen in der Q-Phase brauchen die Zustimmung der Schulleiterin oder des Schulleiters.
   - id: g072
     abschnitt: gyo-unterricht
@@ -1178,7 +1178,7 @@ fragen:
     frage: Wer bestimmt die Standorte für Leistungskurse Sport?
     richtig: Die jeweilige Stadtgemeinde
     falsch:
-      - Die Senatorin für Kinder und Bildung
+      - Der Senator für Kinder und Bildung
       - Der Landessportbund Bremen
       - Jede Schule für sich
     erklaerung: Die Standorte werden von der Stadtgemeinde bestimmt.
@@ -1250,7 +1250,7 @@ fragen:
     richtig: In der E-Phase, mit schulischem Konzept auch im ersten Q-Jahr
     falsch:
       - Im letzten Q-Halbjahr, nach der Meldung zum Abitur
-      - In der E-Phase, mit Genehmigung der Senatorin auch nach dem Abitur
+      - In der E-Phase, mit Genehmigung des Senators auch nach dem Abitur
       - In der Sekundarstufe I, vor Eintritt in die Oberstufe
     erklaerung: Regelmäßig in der Einführungsphase, begründet auch im ersten Jahr der Qualifikationsphase.
   - id: g098
@@ -1742,7 +1742,7 @@ fragen:
     abschnitt: gyo-anlagen
     fundstelle: Anlage 1
     frage: Was gilt nach Anlage 1 GyO-VO für weitere, dort nicht genannte Fächer und für bilinguale Fächer?
-    richtig: Weitere Fächer brauchen die Zustimmung der Senatorin; bilinguale Fächer sind ihr anzugeben
+    richtig: Weitere Fächer brauchen die Zustimmung des Senators; bilinguale Fächer sind ihm anzugeben
     falsch:
       - Beides ist unzulässig; es gelten nur die Fächer der Anlage 1
       - Beides ist ohne Weiteres möglich; die Schule entscheidet allein
@@ -1937,7 +1937,7 @@ fragen:
     frage: Eine Schülerin möchte in der Qualifikationsphase Leistungskurs Chemie belegen, hatte Chemie im zweiten Halbjahr der Einführungsphase aber nicht. Wer kann nach § 9 Abs. 1 GyO-VO eine Ausnahme zulassen?
     richtig: Die Schulleiterin oder der Schulleiter
     falsch:
-      - Die Senatorin für Kinder und Bildung
+      - Der Senator für Kinder und Bildung
       - Die Prüfungskommission
       - Niemand, die Belegung im zweiten Halbjahr ist zwingend
     erklaerung: Leistungskurs- und Prüfungsfächer müssen im zweiten Halbjahr der Einführungsphase belegt sein; die Schulleitung kann Ausnahmen zulassen.
@@ -1966,12 +1966,12 @@ fragen:
     abschnitt: gyo-unterricht
     fundstelle: § 13 Abs. 1
     frage: Darf eine Schule im Fach Sport einen Kurs in einer Sportart anbieten, die nicht in Anlage 3 GyO-VO steht, etwa Klettern?
-    richtig: Ja, mit Zustimmung der Senatorin für Kinder und Bildung
+    richtig: Ja, mit Zustimmung des Senators für Kinder und Bildung
     falsch:
       - Nein, nur die Sportarten der Anlage 3 sind zulässig
       - Ja, wenn die Fachkonferenz Sport zustimmt
       - Ja, aber nur im Grundkurs und nicht als Prüfungsgrundlage
-    erklaerung: Kurse haben eine Sportart nach Anlage 3 zur Grundlage; weitere Sportarten kann die Schule mit Zustimmung der Senatorin anbieten (§ 13 Abs. 1, ebenso Anlage 3).
+    erklaerung: Kurse haben eine Sportart nach Anlage 3 zur Grundlage; weitere Sportarten kann die Schule mit Zustimmung des Senators anbieten (§ 13 Abs. 1, ebenso Anlage 3).
   - id: g175
     abschnitt: gyo-unterricht
     fundstelle: § 13 Abs. 4
@@ -2103,7 +2103,7 @@ fragen:
     falsch:
       - Für die Erstellung aller schriftlichen und mündlichen Prüfungsaufgaben der Schule
       - Für die Erst- und Zweitkorrektur aller schriftlichen Abiturarbeiten
-      - Für die Auswahl der zentralen Aufgaben aus den Vorschlägen der Senatorin
+      - Für die Auswahl der zentralen Aufgaben aus den Vorschlägen des Senators
     erklaerung: Das ist ihr Auftrag nach § 2 Abs. 1.
   - id: a004
     abschnitt: apv-allgemein
@@ -2119,12 +2119,12 @@ fragen:
     abschnitt: apv-allgemein
     fundstelle: § 2 Abs. 2
     frage: Wer bestellt an anerkannten Ersatzschulen den Vorsitz der Prüfungskommission?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Der Schulträger
       - Die Gesamtkonferenz
       - Eine benachbarte öffentliche Schule
-    erklaerung: An anerkannten Ersatzschulen bestellt die Senatorin den Vorsitz.
+    erklaerung: An anerkannten Ersatzschulen bestellt der Senator den Vorsitz.
   - id: a006
     abschnitt: apv-allgemein
     fundstelle: § 2 Abs. 3
@@ -2132,19 +2132,19 @@ fragen:
     richtig: Der Vorsitz, aus dem Kollegium der Schule
     falsch:
       - Die Gesamtkonferenz durch Wahl
-      - Die Senatorin aus dem Kreis der Fachberater
+      - Der Senator aus dem Kreis der Fachberater
       - Die Fachkonferenzen der Prüfungsfächer
     erklaerung: Der Vorsitz beauftragt auch die Stellvertretung.
   - id: a007
     abschnitt: apv-allgemein
     fundstelle: § 2 Abs. 3
     frage: Kann eine Schule mit mehreren Bildungsgängen eine gemeinsame Prüfungskommission bilden?
-    richtig: Ja, mit Genehmigung der Senatorin
+    richtig: Ja, mit Genehmigung des Senators
     falsch:
       - Nein, jeder Bildungsgang braucht eine eigene
       - Ja, ohne Genehmigung, durch Beschluss der Schule
       - Nur in Bremerhaven, mit Zustimmung des Magistrats
-    erklaerung: Die Genehmigung erteilt die Senatorin für Kinder und Bildung.
+    erklaerung: Die Genehmigung erteilt der Senator für Kinder und Bildung.
   - id: a008
     abschnitt: apv-allgemein
     fundstelle: § 2 Abs. 4
@@ -2163,7 +2163,7 @@ fragen:
     falsch:
       - Der Antrag gilt dann als abgelehnt
       - Es wird in einer neuen Sitzung abgestimmt
-      - Die Senatorin für Kinder und Bildung entscheidet
+      - Der Senator für Kinder und Bildung entscheidet
     erklaerung: Stimmenthaltungen sind nicht zulässig.
   - id: a010
     abschnitt: apv-allgemein
@@ -2221,7 +2221,7 @@ fragen:
     frage: Wer ist Prüferin oder Prüfer bei schriftlichen und mündlichen Prüfungen?
     richtig: Die Prüfungsfachlehrkraft im letzten Halbjahr der Qualifikationsphase
     falsch:
-      - Eine von der Senatorin bestimmte Lehrkraft einer anderen Schule
+      - Eine vom Senator bestimmte Lehrkraft einer anderen Schule
       - Die Fachprüfungsleitung des jeweiligen Faches
       - Die Lehrkraft, die den Kurs im ersten Q-Halbjahr unterrichtet hat
     erklaerung: Maßgeblich ist die Lehrkraft des letzten Q-Halbjahres.
@@ -2232,7 +2232,7 @@ fragen:
     richtig: Lehrkräfte in besonderer Funktion mit Lehrbefähigung im Fach oder zumindest im Aufgabenfeld
     falsch:
       - Die Lehrkräfte mit der längsten Dienstzeit an der Schule, unabhängig von ihrer Lehrbefähigung
-      - Externe Fachberaterinnen und Fachberater, die die Senatorin benennt
+      - Externe Fachberaterinnen und Fachberater, die der Senator benennt
       - Klassenleitungen der Einführungsphase mit Lehrbefähigung im Fach
     erklaerung: So regelt es § 3 Abs. 2 Satz 1.
   - id: a017
@@ -2252,7 +2252,7 @@ fragen:
     richtig: Beschluss aussetzen und eine Entscheidung der Prüfungskommission herbeiführen
     falsch:
       - Die Note selbst ändern und die Änderung im Protokoll schriftlich begründen
-      - Die Senatorin um eine Entscheidung über den Beschluss bitten
+      - Den Senator um eine Entscheidung über den Beschluss bitten
       - Die Prüfung mit einem neu besetzten Ausschuss wiederholen lassen
     erklaerung: Die Prüfungskommission entscheidet dann.
   - id: a019
@@ -2342,7 +2342,7 @@ fragen:
     richtig: Die Prüfungskommission, die die Prüfung dann für nicht bestanden erklärt
     falsch:
       - Die Aufsicht führende Lehrkraft, die den Prüfling ausschließt
-      - Die Senatorin für Kinder und Bildung nach Anhörung der Schulleitung
+      - Der Senator für Kinder und Bildung nach Anhörung der Schulleitung
       - Der Fachprüfungsausschuss der betroffenen Prüfung
     erklaerung: Vorläufig kann ausgeschlossen werden; endgültig entscheidet die Kommission.
   - id: a028
@@ -2353,7 +2353,7 @@ fragen:
     falsch:
       - Zustimmung der Erziehungsberechtigten
       - Information der Schulaufsicht und der Polizei
-      - Zustimmung der Senatorin für Kinder und Bildung
+      - Zustimmung des Senators für Kinder und Bildung
     erklaerung: Die Prüfungskommission muss den Prüfling anhören.
   - id: a029
     abschnitt: apv-allgemein
@@ -2389,19 +2389,19 @@ fragen:
     abschnitt: apv-allgemein
     fundstelle: § 6 Abs. 3
     frage: Ein Prüfling versäumt krankheitsbedingt eine schriftliche Abiturprüfung mit zentral gestellten Aufgaben. Wer legt den zweiten Prüfungstermin fest?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Die Prüfungskommission der Schule
       - Die Fachlehrkraft des Prüflings
       - Der Prüfling in Absprache mit der Schule
-    erklaerung: Bei zentral gestellten Aufgaben bestimmt die Senatorin den zweiten Termin.
+    erklaerung: Bei zentral gestellten Aufgaben bestimmt der Senator den zweiten Termin.
   - id: a033
     abschnitt: apv-allgemein
     fundstelle: § 6 Abs. 3
     frage: Ein Prüfling versäumt unverschuldet eine schriftliche Abiturprüfung in einem Fach mit dezentral gestellten Aufgaben. Wer setzt den neuen Termin fest?
     richtig: Die Prüfungskommission
     falsch:
-      - Die Senatorin
+      - Der Senator
       - Die Fachprüfungsleitung
       - Die Prüferin allein
     erklaerung: Ebenso, wenn der zweite zentrale Termin unverschuldet erneut versäumt wird.
@@ -2441,7 +2441,7 @@ fragen:
     frage: Wer entscheidet über Abweichungen von Verfahrensvorschriften beim Nachteilsausgleich?
     richtig: Die Prüfungskommission
     falsch:
-      - Die Senatorin
+      - Der Senator
       - Die Prüferin
       - Ein ärztlicher Gutachter
     erklaerung: So § 6a Satz 3.
@@ -2459,7 +2459,7 @@ fragen:
     abschnitt: apv-zulassung
     fundstelle: § 7 Abs. 1
     frage: Wer legt die Termine für die Meldung zur Abiturprüfung fest?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Die Schulleitung jeder Oberstufe
       - Die Prüfungskommission der Schule
@@ -2503,7 +2503,7 @@ fragen:
     falsch:
       - Ja, ohne mangelhafte Leistungen immer
       - Ja, mit Auflagen
-      - Die Senatorin entscheidet
+      - Der Senator entscheidet
     erklaerung: Wer eine Bedingung nicht erfüllt, wird auch ohne mangelhafte Einzelleistungen nicht zugelassen.
   - id: a044
     abschnitt: apv-zulassung
@@ -2637,7 +2637,7 @@ fragen:
     falsch:
       - Ja, es liegen weniger als sechs eingebrachte Kurse unter 5 Punkten
       - Ja, 300 Punkte sind überschritten
-      - Nur mit Genehmigung der Senatorin
+      - Nur mit Genehmigung des Senators
     erklaerung: "Für die eingebrachten Leistungskurse gilt eine eigene Grenze: Höchstens zwei dürfen unter 5 Punkten liegen."
   - id: a059
     abschnitt: apv-zulassung
@@ -2784,7 +2784,7 @@ fragen:
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 9 Abs. 1
     frage: Wer verfügt jährlich den Zeitplan der Abiturprüfungen?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Jede Prüfungskommission für ihre Schule
       - Die Kultusministerkonferenz für alle Länder
@@ -2863,10 +2863,10 @@ fragen:
   - id: a082
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 9 Abs. 5
-    frage: Was gilt für schriftliche Prüfungen in den von der Senatorin festgesetzten Fächern?
+    frage: Was gilt für schriftliche Prüfungen in den vom Senator festgesetzten Fächern?
     richtig: Zentral gestellte, landesweit einheitliche Aufgaben, die dezentrale Teile enthalten können
     falsch:
-      - Dezentral gestellte Aufgaben der Prüferin, die die Senatorin vorher genehmigt hat
+      - Dezentral gestellte Aufgaben der Prüferin, die der Senator vorher genehmigt hat
       - Bundesweit einheitliche Aufgaben aus dem Pool der Kultusministerkonferenz
       - Zentral gestellte Aufgaben, die keine dezentralen Teile enthalten dürfen
     erklaerung: So § 9 Abs. 5.
@@ -2956,7 +2956,7 @@ fragen:
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 9a Abs. 5
     frage: Welche Fächer können überhaupt Prüfungsfach sein?
-    richtig: Nur Fächer, für die die Senatorin Abiturrichtlinien veröffentlicht hat
+    richtig: Nur Fächer, für die der Senator Abiturrichtlinien veröffentlicht hat
     falsch:
       - Alle Fächer, die in Anlage 1 der GyO-VO aufgeführt sind
       - Alle Fächer, die die Schule in der Qualifikationsphase anbietet
@@ -3011,7 +3011,7 @@ fragen:
       - Alle vier
       - Zwei von vier
       - Nur Schreiben
-    erklaerung: Die Senatorin legt die Struktur fest; sie umfasst drei von vier Kompetenzbereichen.
+    erklaerung: Der Senator legt die Struktur fest; sie umfasst drei von vier Kompetenzbereichen.
   - id: a097
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 10 Abs. 1
@@ -3040,7 +3040,7 @@ fragen:
     falsch:
       - Der Fachprüfungsausschuss am Prüfungstag vor Beginn
       - Die Prüferin oder der Prüfer vorab
-      - Die Senatorin am Vortag der Prüfung
+      - Der Senator am Vortag der Prüfung
     erklaerung: In Latein und Griechisch wählt dagegen der Fachprüfungsausschuss.
   - id: a100
     abschnitt: apv-pruefungsfaecher
@@ -3050,8 +3050,8 @@ fragen:
     falsch:
       - Der Prüfling nach Vorlage aller Aufgaben, je nach Vorgabe
       - Die Prüferin eine Woche vor der Prüfung
-      - Die Senatorin am Vortag der Prüfung
-    erklaerung: Nach den Vorgaben der Senatorin, rechtzeitig vor Beginn.
+      - Der Senator am Vortag der Prüfung
+    erklaerung: Nach den Vorgaben des Senators, rechtzeitig vor Beginn.
   - id: a101
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 10a Abs. 1
@@ -3059,7 +3059,7 @@ fragen:
     richtig: Zwei, in Kunst und Darstellendem Spiel drei
     falsch:
       - Drei, in Kunst und Darstellendem Spiel zwei
-      - Einen, den die Senatorin genehmigt
+      - Einen, den der Senator genehmigt
       - Vier, in Kunst und Musik je fünf
     erklaerung: So § 10a Abs. 1 Satz 1.
   - id: a102
@@ -3069,7 +3069,7 @@ fragen:
     richtig: Gleichwertig, deutlich verschieden, Schwerpunkte in verschiedenen Halbjahren plus ein weiteres Halbjahr
     falsch:
       - Inhaltlich möglichst ähnlich, damit die Auswahl fair bleibt, alle aus demselben Halbjahr
-      - Unterschiedlich schwer, damit die Senatorin den zur Lerngruppe passenden Vorschlag auswählen kann
+      - Unterschiedlich schwer, damit der Senator den zur Lerngruppe passenden Vorschlag auswählen kann
       - Gleichwertig, aber jeweils nur auf ein einziges Halbjahr beschränkt
     erklaerung: In Kunst und Darstellendem Spiel dürfen die Vorschläge insgesamt höchstens zwei Halbjahre als Schwerpunkt haben.
   - id: a103
@@ -3105,7 +3105,7 @@ fragen:
   - id: a106
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 10a Abs. 4
-    frage: Über wen gelangen dezentrale Aufgabenvorschläge zur Senatorin für Kinder und Bildung?
+    frage: Über wen gelangen dezentrale Aufgabenvorschläge zum Senator für Kinder und Bildung?
     richtig: Über Fachprüfungsleitung und Schulleitung
     falsch:
       - Direkt von der Prüferin an die Fachaufsicht
@@ -3116,12 +3116,12 @@ fragen:
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 10a Abs. 4
     frage: Wer wählt bei dezentralen Prüfungen den zu bearbeitenden Vorschlag aus?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Die Prüferin oder der Prüfer
       - Die Schulleiterin oder der Schulleiter
       - Der Prüfling am Prüfungstag
-    erklaerung: Die Senatorin prüft, genehmigt und wählt aus.
+    erklaerung: Der Senator prüft, genehmigt und wählt aus.
   - id: a108
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 10a Abs. 4
@@ -3129,13 +3129,13 @@ fragen:
     richtig: Zwei Vorschläge werden ausgewählt, zwischen denen der Prüfling wählt
     falsch:
       - Die Prüferin wählt den Vorschlag selbst aus
-      - Die Senatorin wählt einen Vorschlag, der Prüfling hat keine Wahl
+      - Der Senator wählt einen Vorschlag, der Prüfling hat keine Wahl
       - Die Prüfungsgruppe stimmt über die drei Vorschläge ab
     erklaerung: So § 10a Abs. 4 Satz 3.
   - id: a109
     abschnitt: apv-pruefungsfaecher
     fundstelle: § 10a Abs. 5
-    frage: Was darf die Senatorin mit dezentralen Aufgabenvorschlägen tun?
+    frage: Was darf der Senator mit dezentralen Aufgabenvorschlägen tun?
     richtig: Neue anfordern, nach Rücksprache ändern oder Aufgaben selbst stellen
     falsch:
       - Nur genehmigen oder ablehnen, ohne sie inhaltlich zu verändern
@@ -3186,7 +3186,7 @@ fragen:
     abschnitt: apv-durchfuehrung
     fundstelle: § 11 Abs. 1
     frage: Wer entscheidet über eine Verlängerung der Arbeitszeit in dezentral geprüften Fächern?
-    richtig: Die Senatorin, auf Antrag
+    richtig: Der Senator, auf Antrag
     falsch:
       - Die Prüfungskommission
       - Die Aufsicht
@@ -3215,7 +3215,7 @@ fragen:
   - id: a118
     abschnitt: apv-durchfuehrung
     fundstelle: § 11 Abs. 3
-    frage: Welche Hilfsmittel sind in der schriftlichen Abiturprüfung grundsätzlich zugelassen, sofern die Senatorin nichts anderes bestimmt?
+    frage: Welche Hilfsmittel sind in der schriftlichen Abiturprüfung grundsätzlich zugelassen, sofern der Senator nichts anderes bestimmt?
     richtig: Rechtschreibwörterbuch, in Fremdsprachen ein Wörterbuch
     falsch:
       - Eigene Mitschriften aus dem Unterricht der Q-Phase
@@ -3250,7 +3250,7 @@ fragen:
     falsch:
       - Nie, auch nicht in Ausnahmefällen
       - Einzelnen Prüflingen jederzeit, wenn sie darum bitten, ohne Protokollvermerk
-      - Nur mit vorheriger Zustimmung der Senatorin
+      - Nur mit vorheriger Zustimmung des Senators
     erklaerung: Inhalt und Begründung kommen ins Protokoll.
   - id: a122
     abschnitt: apv-durchfuehrung
@@ -3310,7 +3310,7 @@ fragen:
     falsch:
       - Der Durchschnitt beider Bewertungen, auf ganze Punkte gerundet
       - Die bessere der beiden Bewertungen, zugunsten des Prüflings
-      - Eine Drittkorrektur durch eine Lehrkraft, die die Senatorin bestellt
+      - Eine Drittkorrektur durch eine Lehrkraft, die der Senator bestellt
     erklaerung: So § 12 Abs. 3 Satz 3 und 4.
   - id: a128
     abschnitt: apv-durchfuehrung
@@ -3330,7 +3330,7 @@ fragen:
     falsch:
       - Der Prüfling
       - Die Prüfungskommission der Schule
-      - Die Senatorin
+      - Der Senator
     erklaerung: So § 13 Abs. 1 Satz 3.
   - id: a130
     abschnitt: apv-durchfuehrung
@@ -3388,7 +3388,7 @@ fragen:
     frage: Wer genehmigt die Aufgabe für eine mündliche Abiturprüfung?
     richtig: Der Vorsitz des Fachprüfungsausschusses
     falsch:
-      - Die Senatorin für Kinder und Bildung
+      - Der Senator für Kinder und Bildung
       - Die Fachkonferenz des Faches
       - Die Schulleiterin oder der Schulleiter
     erklaerung: So § 13 Abs. 4.
@@ -3662,7 +3662,7 @@ fragen:
     richtig: Der Vorsitz der Prüfungskommission, schriftlich
     falsch:
       - Die Prüferin oder der Prüfer, mündlich nach der Konferenz
-      - Die Senatorin für Kinder und Bildung
+      - Der Senator für Kinder und Bildung
       - Die Tutorin per Aushang in der Schule
     erklaerung: Mitgeteilt werden Ergebnisse und angesetzte zusätzliche mündliche Prüfungen.
   - id: a165
@@ -3683,7 +3683,7 @@ fragen:
     falsch:
       - Gar nicht; nur die Prüfungskommission kann sie ansetzen
       - Durch eine mündliche Bitte bei der Prüferin am Prüfungstag
-      - Durch einen Antrag bei der Senatorin nach dem Abitur
+      - Durch einen Antrag beim Senator nach dem Abitur
     erklaerung: Für jedes beantragte Fach wird ein zusätzlicher Termin angesetzt.
   - id: a167
     abschnitt: apv-durchfuehrung
@@ -3806,7 +3806,7 @@ fragen:
     falsch:
       - Eine Nachprüfung im nicht bestandenen Fach vor den Sommerferien
       - Bestanden mit Auflagen für das Abiturzeugnis
-      - Eine Einzelfallentscheidung der Senatorin
+      - Eine Einzelfallentscheidung des Senators
     erklaerung: So § 18 Abs. 4.
   - id: a179
     abschnitt: apv-ergebnis
@@ -3832,7 +3832,7 @@ fragen:
     abschnitt: apv-ergebnis
     fundstelle: § 19 Abs. 1
     frage: Wer bestimmt Form und Inhalt des Abiturzeugnisses?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Jede Schule nach Beschluss der Gesamtkonferenz
       - Die Kultusministerkonferenz für alle Länder
@@ -3882,7 +3882,7 @@ fragen:
     abschnitt: apv-ergebnis
     fundstelle: § 20 Abs. 1
     frage: Wie oft kann eine nicht bestandene Abiturprüfung wiederholt werden?
-    richtig: Einmal; eine zweite Wiederholung kann die Senatorin auf Antrag gestatten
+    richtig: Einmal; eine zweite Wiederholung kann der Senator auf Antrag gestatten
     falsch:
       - Beliebig oft, solange die Höchstverweildauer es erlaubt
       - Zweimal; ein besonderer Antrag ist dafür nicht erforderlich
@@ -3915,14 +3915,14 @@ fragen:
     richtig: Lehrkräfte anderer Schulen sowie Fachberaterinnen und Fachberater
     falsch:
       - Erziehungsberechtigte mit besonderer Fachkenntnis
-      - Hochschullehrende ohne Genehmigung der Senatorin
+      - Hochschullehrende ohne Genehmigung des Senators
       - Ehemalige Schülerinnen und Schüler mit abgeschlossenem Studium im Fach
     erklaerung: So § 21 Satz 1.
   - id: a190
     abschnitt: apv-standards
     fundstelle: § 21
     frage: Wer kann Vorgaben für eine schulübergreifende Zweitkorrektur machen?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Die Prüfungskommission der Schule
       - Die Fachkonferenz des Faches
@@ -3945,7 +3945,7 @@ fragen:
     richtig: Bewertung nach einheitlichen Vorgaben überprüfen und Arbeiten der Schulleitung übergeben
     falsch:
       - Alle Arbeiten als Drittkorrektur bewerten und die Endnote festsetzen
-      - Die zentralen Aufgaben für das Fach entwickeln und an die Senatorin weiterleiten
+      - Die zentralen Aufgaben für das Fach entwickeln und an den Senator weiterleiten
       - Die mündlichen Prüfungen im Fach führen und protokollieren
     erklaerung: So § 22 Abs. 1 Satz 2.
   - id: a193
@@ -3954,7 +3954,7 @@ fragen:
     frage: Was gilt, wenn keine schulbezogene Fachprüfungsleitung beauftragt werden kann?
     richtig: Benachbarte Oberstufen beauftragen gemeinsame Fachprüfungsleitungen
     falsch:
-      - Die Senatorin übernimmt die Fachprüfungsleitung für diese Schule selbst
+      - Der Senator übernimmt die Fachprüfungsleitung für diese Schule selbst
       - Die Schulleitung übernimmt die Aufgabe für das Fach
       - Das Fach kann dann nicht Prüfungsfach sein
     erklaerung: So § 22 Abs. 2.
@@ -3971,7 +3971,7 @@ fragen:
   - id: a195
     abschnitt: apv-standards
     fundstelle: § 23 Abs. 1
-    frage: Was bezieht die Senatorin insbesondere in die Auswertung ein?
+    frage: Was bezieht der Senator insbesondere in die Auswertung ein?
     richtig: Zentrale Aufgaben mit Erwartungshorizonten, abgeglichen mit bewerteten Arbeiten
     falsch:
       - Anwesenheitslisten und Protokolle der schriftlichen Prüfungen aller Schulen
@@ -3985,7 +3985,7 @@ fragen:
     richtig: Prüfungskommission mit den Fachprüfungsleitungen; der Vorsitz fasst zusammen
     falsch:
       - Die Schulkonferenz; die Schulleitung fasst zusammen
-      - Die Senatorin allein; die Schule erhält einen Bericht
+      - Der Senator allein; die Schule erhält einen Bericht
       - Jede Lehrkraft für ihr Fach; die Fachkonferenz fasst die Ergebnisse zusammen
     erklaerung: Grundlage sind die bewerteten Arbeiten und die mündlichen Prüfungen.
   - id: a197
@@ -4037,7 +4037,7 @@ fragen:
       - Den Erwerb des DELF-Zertifikats im Rahmen der Abiturprüfung
       - Ein Auslandsjahr in Frankreich mit Anerkennung in der Q-Phase
       - Eine Abiturprüfung, die vollständig auf Französisch abgelegt wird
-    erklaerung: Das Angebot der Schule muss von der Senatorin genehmigt werden.
+    erklaerung: Das Angebot der Schule muss vom Senator genehmigt werden.
   - id: a202
     abschnitt: apv-schluss
     fundstelle: § 25 Abs. 2
@@ -4084,7 +4084,7 @@ fragen:
     frage: Wer erkennt das Baccalauréat zu?
     richtig: Das französische Ministerium für Erziehung
     falsch:
-      - Die Senatorin für Kinder und Bildung
+      - Der Senator für Kinder und Bildung
       - Das Institut français in Bremen
       - Die Schule auf Beschluss der Prüfungskommission
     erklaerung: Grundlage ist die deutsch-französische Verwaltungsabsprache vom 11. Mai 2006.
@@ -4225,7 +4225,7 @@ fragen:
     richtig: Dezentral mit der Aufgabenstellung beantragen, zentral wird sie vorgegeben
     falsch:
       - In beiden Fällen beantragt der Prüfling sie zu Beginn am Prüfungstag
-      - Zentral wird sie beantragt, dezentral von der Senatorin vorgegeben
+      - Zentral wird sie beantragt, dezentral vom Senator vorgegeben
       - In beiden Fällen legt die Prüfungskommission sie fest
     erklaerung: So der Hinweis unter Tabelle 1.
   - id: a221
@@ -4322,7 +4322,7 @@ fragen:
       - Eine von der Gesamtkonferenz für die Abiturprüfung gewählte Lehrkraft
       - Die Leiterin oder der Leiter der Fachkonferenz mit den meisten Prüflingen im Jahrgang
       - Die dienstälteste Lehrkraft mit Befähigung für das höhere Lehramt
-    erklaerung: Der Vorsitz muss die Befähigung für das höhere Lehramt besitzen. Die Senatorin kann den Vorsitz abweichend regeln; an anerkannten Ersatzschulen bestellt sie ihn.
+    erklaerung: Der Vorsitz muss die Befähigung für das höhere Lehramt besitzen. Der Senator kann den Vorsitz abweichend regeln; an anerkannten Ersatzschulen bestellt er ihn.
   - id: a234
     abschnitt: apv-allgemein
     fundstelle: § 2 Abs. 4
@@ -4349,7 +4349,7 @@ fragen:
     frage: Wer soll bei einer besonderen Fachprüfung, etwa in Sport, den fachpraktischen Teil abnehmen?
     richtig: Dieselben Mitglieder, die den schriftlichen oder mündlichen Teil abnehmen
     falsch:
-      - Ein eigener Ausschuss aus Sportlehrkräften anderer Schulen, den die Senatorin bestellt
+      - Ein eigener Ausschuss aus Sportlehrkräften anderer Schulen, den der Senator bestellt
       - Die Fachprüfungsleitung der Schule allein
       - Die gesamte Prüfungskommission mit vier Mitgliedern
     erklaerung: So § 3 Abs. 1 Satz 4.
@@ -4362,19 +4362,19 @@ fragen:
     falsch:
       - Die Prüfung findet mit den beiden anwesenden Mitgliedern statt
       - Die Prüfung wird auf den Wiederholungstermin im nächsten Schuljahr verschoben
-      - Die Senatorin bestellt eine Lehrkraft einer anderen Schule
+      - Der Senator bestellt eine Lehrkraft einer anderen Schule
     erklaerung: Beschlussfähig ist der Ausschuss mit Vorsitz, Prüferin oder Prüfer und einem weiteren Mitglied; dafür kann eine Stellvertretung bestellt werden.
   - id: a238
     abschnitt: apv-allgemein
     fundstelle: § 6 Abs. 3
     fall: true
-    frage: Ein Prüfling hat eine zentral gestellte schriftliche Abiturprüfung krankheitsbedingt versäumt und versäumt aus nicht zu vertretenden Gründen auch den von der Senatorin festgelegten zweiten Termin. Wer setzt nach § 6 Abs. 3 AP-V den neuen Termin fest?
+    frage: Ein Prüfling hat eine zentral gestellte schriftliche Abiturprüfung krankheitsbedingt versäumt und versäumt aus nicht zu vertretenden Gründen auch den vom Senator festgelegten zweiten Termin. Wer setzt nach § 6 Abs. 3 AP-V den neuen Termin fest?
     richtig: Die Prüfungskommission
     falsch:
-      - Erneut die Senatorin für Kinder und Bildung
+      - Erneut der Senator für Kinder und Bildung
       - Die Prüferin oder der Prüfer
       - Niemand, ein weiterer Termin ist nicht vorgesehen
-    erklaerung: Den zweiten Termin legt die Senatorin fest; wird auch er unverschuldet versäumt, setzt die Prüfungskommission einen neuen Termin fest.
+    erklaerung: Den zweiten Termin legt der Senator fest; wird auch er unverschuldet versäumt, setzt die Prüfungskommission einen neuen Termin fest.
   - id: a239
     abschnitt: apv-allgemein
     fundstelle: § 6 Abs. 3
@@ -4383,7 +4383,7 @@ fragen:
     richtig: Ein angeforderter, von der Fachaufsicht gewählter und genehmigter Vorschlag
     falsch:
       - Die zentrale Aufgabe des ersten Termins, unverändert
-      - Eine zentrale Aufgabe aus dem Vorjahr, die die Senatorin dafür auswählt
+      - Eine zentrale Aufgabe aus dem Vorjahr, die der Senator dafür auswählt
       - Eine von der Prüferin frei gestellte Aufgabe ohne Genehmigung
     erklaerung: In dezentral geprüften Fächern kann dagegen ein nicht gewählter, von der Fachaufsicht genehmigter Aufgabenvorschlag gestellt werden.
   - id: a240
@@ -4529,7 +4529,7 @@ fragen:
   - id: z006
     abschnitt: zvo-allgemein
     fundstelle: § 3 Abs. 2
-    frage: Was gilt nach der Zeugnisverordnung für Fächer, die nicht durch die Stundentafel der Senatorin vorgegeben sind?
+    frage: Was gilt nach der Zeugnisverordnung für Fächer, die nicht durch die Stundentafel des Senators vorgegeben sind?
     richtig: Sie müssen im Zeugnis der Schule beschrieben sein
     falsch:
       - Sie dürfen im Zeugnis nicht aufgeführt werden
@@ -4550,7 +4550,7 @@ fragen:
     abschnitt: zvo-allgemein
     fundstelle: § 4 Abs. 1
     frage: Wann werden Leistungen in Arbeitsgemeinschaften nach der Zeugnisverordnung benotet?
-    richtig: Nur wenn die Senatorin oder die Schule dies besonders bestimmt
+    richtig: Nur wenn der Senator oder die Schule dies besonders bestimmt
     falsch:
       - Immer, wenn die Arbeitsgemeinschaft mindestens ein Halbjahr dauert
       - Nur auf Wunsch der Schülerin oder des Schülers für das Abschlusszeugnis
@@ -4871,7 +4871,7 @@ fragen:
     frage: Auf welcher Grundlage beschließt die Zeugniskonferenz Lernentwicklungsberichte?
     richtig: Auf Grundlage eines Vorschlags der Klassenlehrerin oder des Klassenlehrers
     falsch:
-      - Auf Grundlage eines landesweiten Kompetenztests der Senatorin
+      - Auf Grundlage eines landesweiten Kompetenztests des Senators
       - Auf Grundlage der Selbsteinschätzung der Schülerin oder des Schülers
       - Auf Grundlage der Noten der Lehrkräfte, die in den Bericht umformuliert werden
     erklaerung: Der Bericht darf die schriftliche Einzelbeurteilung der Lehrkräfte im Ergebnis nicht verändern.
@@ -4932,10 +4932,10 @@ fragen:
     frage: Wer legt nach § 13 der Zeugnisverordnung die Zeugnisformulare fest?
     richtig: Die Schule, im Rahmen der Verordnung und der Zeugniserlasse
     falsch:
-      - Ausschließlich die Senatorin, mit landeseinheitlichen Formularen
+      - Ausschließlich der Senator, mit landeseinheitlichen Formularen
       - Die Schulkonferenz, ohne inhaltliche Vorgaben
       - Die Kultusministerkonferenz für alle Länder gemeinsam
-    erklaerung: Das Nähere bestimmt die Senatorin in Zeugniserlassen.
+    erklaerung: Das Nähere bestimmt der Senator in Zeugniserlassen.
   - id: z046
     abschnitt: zvo-verfahren
     fundstelle: § 14
@@ -4963,7 +4963,7 @@ fragen:
     richtig: Der Vorsitz der Prüfungskommission und die Schulleitung
     falsch:
       - Die Tutorin oder der Tutor und die Oberstufenleitung
-      - Die Senatorin für Kinder und Bildung und die Schulleitung
+      - Der Senator für Kinder und Bildung und die Schulleitung
       - Alle vier Mitglieder der Prüfungskommission
     erklaerung: So § 16 Abs. 1 Satz 2.
   - id: z049
@@ -5011,9 +5011,9 @@ fragen:
     abschnitt: zvo-schularten
     fundstelle: § 18 Abs. 2
     frage: Unter welchen Voraussetzungen können Grundschulen die Lernentwicklungsberichte der Jahrgangsstufen 3 und 4 um zusammengefasste Noten ergänzen?
-    richtig: Mit Genehmigung der Senatorin; den Antrag muss die Schulkonferenz mit Zweidrittelmehrheit befürworten
+    richtig: Mit Genehmigung des Senators; den Antrag muss die Schulkonferenz mit Zweidrittelmehrheit befürworten
     falsch:
-      - Auf Beschluss der Gesamtkonferenz mit einfacher Mehrheit; eine Genehmigung der Senatorin ist nicht nötig
+      - Auf Beschluss der Gesamtkonferenz mit einfacher Mehrheit; eine Genehmigung des Senators ist nicht nötig
       - Auf Wunsch einzelner Erziehungsberechtigter für ihr Kind, ohne Beschluss der Schule
       - Gar nicht; Noten sind in der Grundschule nach der Zeugnisverordnung ausgeschlossen
     erklaerung: Die Note steht dann in verbaler Form und in Ziffernform am Ende des Schuljahres.
@@ -5167,7 +5167,7 @@ fragen:
     falsch:
       - Die Schulleitung jederzeit auf Antrag der Erziehungsberechtigten, mit sofortiger Wirkung im Halbjahr
       - Das Zentrum für unterstützende Pädagogik einmal zu Beginn der Sekundarstufe I
-      - Die Senatorin für Kinder und Bildung auf Vorschlag der Klassenleitung
+      - Der Senator für Kinder und Bildung auf Vorschlag der Klassenleitung
     erklaerung: So § 27 Abs. 3.
   - id: z069
     abschnitt: zvo-weitere
@@ -5236,7 +5236,7 @@ fragen:
     fundstelle: § 29 Abs. 3
     fall: true
     frage: Wer entscheidet über die nachträgliche Zuerkennung eines Abschlusses für ein Zeugnis, das laut Beschlussdatum fünf Jahre alt ist?
-    richtig: Die Senatorin für Kinder und Bildung
+    richtig: Der Senator für Kinder und Bildung
     falsch:
       - Die Schule, die das Zeugnis ausgestellt hat
       - Die Schule, die die Person zuletzt besucht hat
@@ -5249,7 +5249,7 @@ fragen:
     richtig: Das Praktikantenamt der Fachoberschulen in Bremen oder Bremerhaven
     falsch:
       - Die Schule, an der der schulische Teil der Fachhochschulreife erworben wurde
-      - Die Senatorin für Kinder und Bildung in jedem Einzelfall
+      - Der Senator für Kinder und Bildung in jedem Einzelfall
       - Die Handelskammer nach Abschluss des Praktikums
     erklaerung: Zuständig ist das Praktikantenamt am Standort der Schule, die den schulischen Teil zuerkannt hat; es handelt, sobald schulischer und berufsbezogener Teil nachgewiesen sind.
   - id: z077
@@ -5265,7 +5265,7 @@ fragen:
   - id: z078
     abschnitt: zvo-weitere
     fundstelle: § 29 Abs. 5
-    frage: Was kann die Senatorin nach § 29 Abs. 5 der Zeugnisverordnung in begründeten Einzelfällen?
+    frage: Was kann der Senator nach § 29 Abs. 5 der Zeugnisverordnung in begründeten Einzelfällen?
     richtig: Abschlüsse zuerkennen, auch wenn die Voraussetzungen der Bildungsgangsverordnung nicht erfüllt sind
     falsch:
       - Noten in bereits erteilten Zeugnissen nachträglich ändern, wenn Erziehungsberechtigte es beantragen
@@ -5279,15 +5279,15 @@ fragen:
     frage: Das Zeugnis einer öffentlichen Schule in Niedersachsen weist eine Berechtigung aus. Gilt diese nach der Bremer Zeugnisverordnung auch in Bremen?
     richtig: Ja, unmittelbar, außer der Inhalt weicht erheblich von den Bremer Anforderungen ab
     falsch:
-      - Nur, wenn die Senatorin die Berechtigung im Einzelfall anerkennt
+      - Nur, wenn der Senator die Berechtigung im Einzelfall anerkennt
       - Nein, Berechtigungen anderer Länder müssen in Bremen in jedem Fall neu erworben werden
       - Nur, wenn die aufnehmende Bremer Schule sie ausdrücklich bestätigt
-    erklaerung: Über Berechtigungen aus Zeugnissen außerhalb Deutschlands entscheidet die Senatorin im Einzelfall (§ 30 Abs. 2).
+    erklaerung: Über Berechtigungen aus Zeugnissen außerhalb Deutschlands entscheidet der Senator im Einzelfall (§ 30 Abs. 2).
   - id: z080
     abschnitt: zvo-weitere
     fundstelle: § 30 Abs. 2
     frage: Wer entscheidet nach der Zeugnisverordnung über Berechtigungen aus Zeugnissen, die außerhalb Deutschlands erworben wurden?
-    richtig: Die Senatorin für Kinder und Bildung im Einzelfall
+    richtig: Der Senator für Kinder und Bildung im Einzelfall
     falsch:
       - Die aufnehmende Schule nach eigener Prüfung
       - Die Kultusministerkonferenz einheitlich für alle Länder
@@ -5510,7 +5510,7 @@ fragen:
     frage: Wie lange kann ein Auslandsaufenthalt mit Besuch einer ausländischen Schule nach § 6 der Verordnung über die Sekundarstufe I des Gymnasiums dauern?
     richtig: Ein halbes Jahr, mit Genehmigung der Schulleitung
     falsch:
-      - Ein ganzes Schuljahr, mit Genehmigung der Senatorin
+      - Ein ganzes Schuljahr, mit Genehmigung des Senators
       - Bis zu drei Monate, ohne Genehmigung
       - Ein halbes Jahr, mit Zustimmung der Klassenkonferenz
     erklaerung: Danach wird die Schulzeit ohne zeitliche Verzögerung fortgesetzt.
@@ -5561,10 +5561,10 @@ fragen:
     frage: Wer muss der Einrichtung eines bilingualen Profils an einem Gymnasium in der Stadtgemeinde Bremerhaven zustimmen?
     richtig: Der Magistrat
     falsch:
-      - Die Senatorin
+      - Der Senator
       - Die Schulkonferenz allein
       - Der Schulelternbeirat
-    erklaerung: In der Stadtgemeinde Bremen ist die Zustimmung der Senatorin nötig.
+    erklaerung: In der Stadtgemeinde Bremen ist die Zustimmung des Senators nötig.
   - id: s026
     abschnitt: sek1-unterricht
     fundstelle: § 8 Abs. 1
@@ -5767,7 +5767,7 @@ fragen:
     falsch:
       - Wenn die Schülerin oder der Schüler die allgemeine Schulpflicht bereits erfüllt hat
       - Wenn die Schülerin oder der Schüler die allgemeine Schulpflicht bereits vollständig erfüllt hat
-      - Wenn die Erziehungsberechtigten einen Antrag bei der Senatorin stellen
+      - Wenn die Erziehungsberechtigten einen Antrag beim Senator stellen
     erklaerung: Die erfüllte Schulpflicht ist dagegen Voraussetzung für die Prüfung zur Einfachen Berufsbildungsreife (§ 14 Abs. 2). Die Erziehungsberechtigten sind jeweils rechtzeitig zu informieren.
   - id: s046
     abschnitt: sek1-weitere

@@ -242,9 +242,10 @@ function renderStatic(): void {
     return `<div class="row"><span>${voBadge(s.regulation)} <b>${esc(s.name)}</b> <span class="poolinfo">· ${qs.length} Fragen</span></span><span class="chips">${chips}</span></div>`;
   }).join('');
 
-  el('foot').innerHTML =
+  // Vor den festen Absatz mit Impressum und Datenschutz aus index.html, der auch ohne JavaScript dasteht.
+  el('foot').insertAdjacentHTML('afterbegin',
     `<p>Grundlage: ${catalogue.regulations.map(r => `<a href="${esc(r.source)}" target="_blank" rel="noopener">${esc(r.title)} (${r.short}) vom ${esc(r.dated)}</a>, ${esc(r.version)}`).join('; ')}.</p>` +
-    `<p>Das Quiz ersetzt nicht den Verordnungstext; bei Abweichungen gilt die amtliche Fassung. Dein Lernstand wird nur in diesem Browser gespeichert. Fragenkatalog Version ${catalogue.version}, Stand ${esc(catalogue.updated)}.</p>`;
+    `<p>Das Quiz ersetzt nicht den Verordnungstext; bei Abweichungen gilt die amtliche Fassung. Dein Lernstand wird nur in diesem Browser gespeichert. Fragenkatalog Version ${catalogue.version}, Stand ${esc(catalogue.updated)}.</p>`);
 }
 
 /* ---------- Runde ---------- */
