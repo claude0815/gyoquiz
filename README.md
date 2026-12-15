@@ -4,8 +4,6 @@ Multiple-Choice-Quiz zur **Verordnung über die Gymnasiale Oberstufe (GyO-VO)**,
 **Verordnung über die Abiturprüfung im Lande Bremen (AP-V)**, zur **Zeugnisverordnung** und zur
 **Verordnung über die Sekundarstufe I des Gymnasiums** – für Lehrkräfte und Schulleitungen.
 
-**Seite:** https://claude0815.github.io/gyoquiz/
-
 - 545 Fragen, die jeden Paragraphen und jede Anlage der vier Verordnungen abdecken
 - Filter nach Verordnung, Abschnitt und Fall-/Rechenfragen
 - Erklärung mit Fundstelle nach jeder Antwort, Auswertung in Notenpunkten
@@ -71,4 +69,5 @@ Auftrag. Einen fertigen Startprompt gibt es in [`docs/claude-code-start.md`](doc
 - Arbeitszeiten der schriftlichen Prüfung zusätzlich abgeglichen mit Mitteilung Nr. 221/2024 der Senatorin für Kinder und Bildung
 
 Das Quiz ersetzt nicht den Verordnungstext; bei Abweichungen gilt die amtliche Fassung.
-Vor einer breiten Veröffentlichung bitte prüfen, ob für die Seite ein Impressum nötig ist.
+Es ist ein privates Projekt, kein Angebot einer Behörde oder Schule. Impressum und Datenschutzhinweis liegen
+zentral im Repo `startseite`.
