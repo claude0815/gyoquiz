@@ -71,3 +71,8 @@ Auftrag. Einen fertigen Startprompt gibt es in [`docs/claude-code-start.md`](doc
 Das Quiz ersetzt nicht den Verordnungstext; bei Abweichungen gilt die amtliche Fassung.
 Es ist ein privates Projekt, kein Angebot einer Behörde oder Schule. Impressum und Datenschutzhinweis liegen
 zentral im Repo `startseite`.
+
+## Lizenz
+
+MIT, siehe [`LICENSE`](LICENSE). Die mitgelieferten Schriften IBM Plex Sans, IBM Plex Mono und Literata stehen unter der
+SIL Open Font License 1.1; die Hinweise stehen in [`public/lizenzen.txt`](public/lizenzen.txt) und sind in der Fußzeile verlinkt.
